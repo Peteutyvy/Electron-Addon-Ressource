@@ -1,0 +1,163 @@
+{
+	"resource_pack_name": "vanilla",
+	"texture_name": "atlas.terrain",
+	"padding": 8,
+	"num_mip_levels": 4,
+	"texture_data": {
+
+		"electrical_refinery1": {
+			"textures": "textures/blocks/electrical_refinery/1"
+		},
+		"electrical_refinery2": {
+			"textures": "textures/blocks/electrical_refinery/2"
+		},
+		"electrical_refinery3": {
+			"textures": "textures/blocks/electrical_refinery/3"
+		},
+
+		"uranium_block": {
+			"textures": "textures/blocks/uranium_block"
+		},
+		"refined_uranium_block": {
+			"textures": "textures/blocks/refined_uranium_block"
+		},
+		"raw_spodumene_block": {
+			"textures": "textures/blocks/raw_spodumene_block"
+		},
+		"deepslate_uranium_ore": {
+			"textures": "textures/blocks/deepslate_uranium_ore"
+		},
+		"uranium_ore": {
+			"textures": "textures/blocks/uranium_ore"
+		},
+		"nuclear_reactor": {
+			"textures": "textures/blocks/nuclear_reactor"
+		},
+		"lithium_battery_upgraded": {
+			"textures": "textures/blocks/lithium_battery_upgraded"
+		},
+		"lithium_block": {
+			"textures": "textures/blocks/lithium_block"
+		},
+		"spodumene_ore": {
+			"textures": "textures/blocks/spodumene_ore"
+		},
+		"lithium_battery0": {
+			"textures": "textures/blocks/lithium_battery/0"
+		},
+		"lithium_battery1": {
+			"textures": "textures/blocks/lithium_battery/1"
+		},
+		"lithium_battery2": {
+			"textures": "textures/blocks/lithium_battery/2"
+		},
+		"lithium_battery3": {
+			"textures": "textures/blocks/lithium_battery/3"
+		},
+		"lithium_battery4": {
+			"textures": "textures/blocks/lithium_battery/4"
+		},
+		"lithium_battery5": {
+			"textures": "textures/blocks/lithium_battery/5"
+		},
+		"lithium_battery6": {
+			"textures": "textures/blocks/lithium_battery/6"
+		},
+		"lithium_battery7": {
+			"textures": "textures/blocks/lithium_battery/7"
+		},
+		"lithium_battery8": {
+			"textures": "textures/blocks/lithium_battery/8"
+		},
+		"lithium_battery_upgraded0": {
+			"textures": "textures/blocks/lithium_battery_upgraded/0"
+		},
+		"lithium_battery_upgraded1": {
+			"textures": "textures/blocks/lithium_battery_upgraded/1"
+		},
+		"lithium_battery_upgraded2": {
+			"textures": "textures/blocks/lithium_battery_upgraded/2"
+		},
+		"lithium_battery_upgraded3": {
+			"textures": "textures/blocks/lithium_battery_upgraded/3"
+		},
+		"lithium_battery_upgraded4": {
+			"textures": "textures/blocks/lithium_battery_upgraded/4"
+		},
+		"lithium_battery_upgraded5": {
+			"textures": "textures/blocks/lithium_battery_upgraded/5"
+		},
+		"lithium_battery_upgraded6": {
+			"textures": "textures/blocks/lithium_battery_upgraded/6"
+		},
+		"lithium_battery_upgraded7": {
+			"textures": "textures/blocks/lithium_battery_upgraded/7"
+		},
+		"lithium_battery_upgraded8": {
+			"textures": "textures/blocks/lithium_battery_upgraded/8"
+		},
+		"lithium_battery_elite0": {
+			"textures": "textures/blocks/lithium_battery_elite/0"
+		},
+		"lithium_battery_elite1": {
+			"textures": "textures/blocks/lithium_battery_elite/1"
+		},
+		"lithium_battery_elite2": {
+			"textures": "textures/blocks/lithium_battery_elite/2"
+		},
+		"lithium_battery_elite3": {
+			"textures": "textures/blocks/lithium_battery_elite/3"
+		},
+		"lithium_battery_elite4": {
+			"textures": "textures/blocks/lithium_battery_elite/4"
+		},
+		"lithium_battery_elite5": {
+			"textures": "textures/blocks/lithium_battery_elite/5"
+		},
+		"lithium_battery_elite6": {
+			"textures": "textures/blocks/lithium_battery_elite/6"
+		},
+		"lithium_battery_elite7": {
+			"textures": "textures/blocks/lithium_battery_elite/7"
+		},
+		"lithium_battery_elite8": {
+			"textures": "textures/blocks/lithium_battery_elite/8"
+		},
+		"lithium_battery_ultimate0": {
+			"textures": "textures/blocks/lithium_battery_ultimate/0"
+		},
+		"lithium_battery_ultimate1": {
+			"textures": "textures/blocks/lithium_battery_ultimate/1"
+		},
+		"lithium_battery_ultimate2": {
+			"textures": "textures/blocks/lithium_battery_ultimate/2"
+		},
+		"lithium_battery_ultimate3": {
+			"textures": "textures/blocks/lithium_battery_ultimate/3"
+		},
+		"lithium_battery_ultimate4": {
+			"textures": "textures/blocks/lithium_battery_ultimate/4"
+		},
+		"lithium_battery_ultimate5": {
+			"textures": "textures/blocks/lithium_battery_ultimate/5"
+		},
+		"lithium_battery_ultimate6": {
+			"textures": "textures/blocks/lithium_battery_ultimate/6"
+		},
+		"lithium_battery_ultimate7": {
+			"textures": "textures/blocks/lithium_battery_ultimate/7"
+		},
+		"lithium_battery_ultimate8": {
+			"textures": "textures/blocks/lithium_battery_ultimate/8"
+		},
+		"cable_connector": {
+			"textures": "textures/blocks/cable_connector"
+		},
+		"coal_generator": {
+			"textures": "textures/blocks/coal_generator"
+		},
+		"coal_generator_on": {
+			"textures": "textures/blocks/coal_generator_on"
+		}
+	}
+}

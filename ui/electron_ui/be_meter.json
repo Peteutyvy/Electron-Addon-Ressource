@@ -1,0 +1,104 @@
+{
+  "namespace": "be_meter",
+
+  "be_meter_popup_stay": {
+    "anim_type": "offset",
+    "duration": 1,
+    "from": [0, 30],
+    "to": [0, 30],
+    "next": "@be_meter.be_meter_popup_offset_out"
+  },
+
+  "be_meter_popup_offset_out": {
+    "anim_type": "offset",
+    "easing": "in_expo",
+    "duration": 0.5,
+    "from": [0, 30],
+    "to": [0, -60],
+    "destroy_at_end": "hud_title_text",
+    "end_event": "hud_title_text_complete"
+  },
+
+  "be_meter_popup": {
+    "type": "image",
+    "size": ["100%c", "100%c"],
+    "layer": 9,
+    "offset": "@be_meter.be_meter_popup_stay",
+    "texture": "textures/ui/purpleBorder",
+    "anchor_from" : "top_middle",
+    "anchor_to" : "top_middle",
+    "controls": [
+      {
+        "stack_panel": {
+          "type": "stack_panel",
+          "size": ["100%c", "100%cm"],
+          "orientation": "horizontal",
+          "controls": [
+            {
+              "margin": {
+                "type": "panel",
+                "size": ["100%c + 14px", "100%c + 12px"],
+                "controls": [
+                  {
+                    "label": {
+                      "type": "label",
+                      "size": ["default", "default"],
+                      "layer": 10,
+                      "text": "#text",
+                      "shadow": true,
+                      "localize": false,
+                      "bindings": [
+                        {
+                          "binding_name": "#hud_title_text_string",
+                          "binding_type": "global"
+                        },
+                        {
+                          "binding_type": "view",
+                          "source_property_name": "(#hud_title_text_string - 'electron:be_meter')",
+                          "target_property_name": "#text"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "panel": {
+                "type": "panel",
+                "size": ["100%y", "100%sm"],
+                "bindings": [
+                  {
+                    "binding_name": "#hud_subtitle_text_string",
+                    "binding_type": "global"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "(not (#hud_subtitle_text_string = ''))",
+                    "target_property_name": "#visible"
+                  }
+                ],
+                "controls": [
+                  {
+                    "image": {
+                      "type": "image",
+                      "texture": "#texture",
+                      "size": ["100% - 12px", "100% - 12px"],
+                      "bindings": [
+                        {
+                          "binding_name": "#hud_subtitle_text_string",
+                          "binding_name_override": "#texture",
+                          "binding_type": "global"
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

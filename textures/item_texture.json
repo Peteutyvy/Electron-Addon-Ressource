@@ -1,0 +1,112 @@
+{
+	"texture_data": {
+		"circuit_plate": {
+			"textures": "textures/items/circuit_plate.png"
+		},
+		"electric_circuit3": {
+			"textures": "textures/items/electric_circuit3.png"
+		},
+		"electric_circuit2": {
+			"textures": "textures/items/electric_circuit2.png"
+		},
+		"electric_circuit1": {
+			"textures": "textures/items/electric_circuit1.png"
+		},
+		"refined_uranium_ingot": {
+			"textures": "textures/items/refined_uranium_ingot.png"
+		},
+		"uranium_ingot": {
+			"textures": "textures/items/uranium_ingot.png"
+		},
+		"steel_dust": {
+			"textures": "textures/items/steel_dust.png"
+		},
+		"reinforced_alloy_stick": {
+			"textures": "textures/items/reinforced_alloy_stick.png"
+		},
+		"steel_stick": {
+			"textures": "textures/items/steel_stick.png"
+		},
+		"refined_uranium_bar": {
+			"textures": "textures/items/refined_uranium_bar.png"
+		},
+		"uranium_bar": {
+			"textures": "textures/items/uranium_bar.png"
+		},
+		"refined_uranium": {
+			"textures": "textures/items/refined_uranium.png"
+		},
+		"uranium": {
+			"textures": "textures/items/uranium.png"
+		},
+		"be_helmet": {
+			"textures": "textures/items/be_helmet.png"
+		},
+		"steel_plate": {
+			"textures": "textures/items/steel_plate.png"
+		},
+		"electrical_connector": {
+			"textures": "textures/items/electrical_connector.png"
+		},
+		"reinforced_alloy_plate": {
+			"textures": "textures/items/reinforced_alloy_plate.png"
+		},
+		"reinforced_alloy": {
+			"textures": "textures/items/reinforced_alloy.png"
+		},
+		"lithium_ingot": {
+			"textures": "textures/items/lithium_ingot.png"
+		},
+		"raw_spodumene": {
+			"textures": "textures/items/raw_spodumene.png"
+		},
+		"be_meter": {
+			"textures": "textures/items/be_meter.png"
+		},
+		"be_orb_supercharged": {
+			"textures": "textures/items/be_orb_supercharged.png"
+		},
+		"be_orb_charged": {
+			"textures": "textures/items/be_orb_charged.png"
+		},
+		"be_orb_compressed": {
+			"textures": "textures/items/be_orb_compressed.png"
+		},
+		"be_orb_big": {
+			"textures": "textures/items/be_orb_big.png"
+		},
+		"be_orb": {
+			"textures": "textures/items/be_orb.png"
+		},
+		"steel_boots": {
+			"textures": "textures/items/steel_boots.png"
+		},
+		"steel_leggings": {
+			"textures": "textures/items/steel_leggings.png"
+		},
+		"steel_chestplate": {
+			"textures": "textures/items/steel_chestplate.png"
+		},
+		"steel_helmet": {
+			"textures": "textures/items/steel_helmet.png"
+		},
+		"cable3": {
+			"textures": "textures/items/cable3.png"
+		},
+		"cable2": {
+			"textures": "textures/items/cable2.png"
+		},
+		"cable1": {
+			"textures": "textures/items/cable1.png"
+		},
+		"copper_wire": {
+			"textures": "textures/items/copper_wire.png"
+		},
+		"plier": {
+			"textures": "textures/items/plier.png"
+		},
+		"steel": {
+			"textures": "textures/items/steel.png"
+		}
+	}
+}

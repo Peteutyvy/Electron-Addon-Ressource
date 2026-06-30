@@ -1,0 +1,59 @@
+{
+	"format_version": "1.19.0",
+	"minecraft:geometry": [
+		{
+			"description": {
+				"identifier": "geometry.electrical_refinery",
+				"texture_width": 64,
+				"texture_height": 64,
+				"visible_bounds_width": 2,
+				"visible_bounds_height": 2.5,
+				"visible_bounds_offset": [0, 0.75, 0]
+			},
+			"bones": [
+				{
+					"name": "block",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{
+							"origin": [-8, 0, -8],
+							"size": [16, 16, 16],
+							"uv": {
+								"north": {"uv": [16, 16], "uv_size": [16, 16]},
+								"east": {"uv": [0, 0], "uv_size": [16, 16]},
+								"south": {"uv": [0, 32], "uv_size": [16, 16]},
+								"west": {"uv": [0, 16], "uv_size": [16, 16]},
+								"up": {"uv": [16, 0], "uv_size": [16, 16]},
+								"down": {"uv": [32, 16], "uv_size": [16, -16]}
+							}
+						},
+						{"origin": [-8, 4, -4], "size": [16, 3, 8], "uv": [16, 32]}
+					]
+				},
+				{
+					"name": "bone2",
+					"parent": "block",
+					"pivot": [0, 0, 0],
+					"cubes": [
+						{"origin": [-2, 6.5, -2], "size": [4, 2, 4], "uv": [32, 16]}
+					]
+				},
+				{
+					"name": "bone",
+					"parent": "block",
+					"pivot": [4, 3, 0],
+					"cubes": [
+						{"origin": [3, 3, -1], "size": [2, 2, 2], "pivot": [4, 3, 0], "rotation": [4.30963, 29.7174, 8.64388], "uv": [48, 0]},
+						{"origin": [-4, 3, -2], "size": [2, 2, 2], "pivot": [-3, 3, -1], "rotation": [4.30963, 29.7174, 8.64388], "uv": [48, 0]},
+						{"origin": [2, 4, 0], "size": [2, 2, 2], "pivot": [3, 4, 1], "rotation": [-174.92489, -32.12411, 171.12587], "uv": [48, 0]},
+						{"origin": [1, 3, -3], "size": [2, 2, 2], "pivot": [2, 3, -2], "rotation": [-179.58339, 77.16394, 169.82399], "uv": [48, 0]},
+						{"origin": [1, 3, 1], "size": [2, 2, 2], "pivot": [2, 3, 2], "rotation": [2.70377, -25.71546, 32.27842], "uv": [48, 0]},
+						{"origin": [-5, 3, 1], "size": [2, 2, 2], "pivot": [-4, 3, 2], "rotation": [-6.21087, 7.29763, -21.74688], "uv": [48, 0]},
+						{"origin": [-3, 4, -1], "size": [2, 2, 2], "pivot": [-2, 4, 0], "rotation": [-0.03232, 9.57185, 18.64687], "uv": [48, 0]},
+						{"origin": [-6, 3, -1], "size": [2, 2, 2], "pivot": [-5, 3, 0], "rotation": [2.70377, -25.71546, 32.27842], "uv": [48, 0]}
+					]
+				}
+			]
+		}
+	]
+}

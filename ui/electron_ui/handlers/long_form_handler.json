@@ -1,0 +1,53 @@
+{
+  "namespace": "long_form_handler",
+
+  "handler": {
+    "type": "panel",
+    "controls": [
+      {
+        "coal_generator@long_form_handler.long_form_handler": {
+          "size": [220, 180],
+          "$child_control": "coal_generator.main_coal_generator_panel",
+          "$binding_condition_text": "§e§l§e§c§t§r§o§n§0§0§1§r",
+
+          "$background_texture": "textures/electron_ui/background/machine_bg1",
+          "$simple_background_texture": "textures/electron_ui/background/simple_machine_bg1",
+          "$button_texture": "textures/electron_ui/background/machine_button_bg1"
+        }
+      },
+      {
+        "electrical_refinery@long_form_handler.long_form_handler": {
+          "size": [220, 180],
+          "$child_control": "electrical_refinery.main_electrical_refinery_panel",
+          "$binding_condition_text": "§e§l§e§c§t§r§o§n§0§0§6§r",
+
+          "$background_texture": "textures/electron_ui/background/machine_bg3",
+          "$simple_background_texture": "textures/electron_ui/background/simple_machine_bg3",
+          "$button_texture": "textures/electron_ui/background/machine_button_bg3"
+        }
+      }
+    ]
+  },
+
+  "long_form_handler": {
+    "$child_control|default": "",
+    "$binding_condition_text|default": "",
+
+    "type": "panel",
+    "controls": [
+      {
+        "dialogue@$child_control": {}
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#title_text"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(('%.36s' * #title_text) = $binding_condition_text)",
+        "target_property_name": "#visible"
+      }
+    ]
+  }
+}

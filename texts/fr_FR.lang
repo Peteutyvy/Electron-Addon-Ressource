@@ -1,0 +1,20 @@
+electron.cable.warn.different_dimension=Le cable ne peut pas traverser une dimension
+electron.cable.warn.too_far=Le connecteur de cable est trop loin
+electron.cable.warn.already_connected=Il y a déja un cable ici
+electron.cable.warn.un_binded=Le cable est maintenant délié de tout connecteur
+electron.cable.warn.binded=Le cable est maintenant lié au connecteur de cable\n(Sneak + Clic droit pour délier)
+electron.cable.warn.connected=Le cable est maintenant connecté
+
+item.electron:steel_helmet=Casque en acier
+item.electron:steel_chestplate=Plastron en acier
+item.electron:steel_leggings=Pantalons en acier
+item.electron:steel_boots=Bottes en acier
+item.electron:steel=Lingot d'acier
+tile.electron:coal_generator.name=Générateur à charbon
+tile.electron:cable_connector.name=Connecteur de cable
+item.electron:plier=Pince
+item.electron:cable=Cable
+item.electron:copper_wire=Fil de cuivre
+item.electron:cable1=Cable T-1
+item.electron:cable2=Cable T-2
+item.electron:cable3=Cable T-3

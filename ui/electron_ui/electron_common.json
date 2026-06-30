@@ -1,0 +1,246 @@
+{
+  "namespace": "e_common",
+
+  "capacity_tank": {
+    "$tank_background_texture|default": "textures/electron_ui/background/simple_mchine_bg1",
+    "$use_shadow|default": true,
+    "$use_focus_border_and_hover_text|default": false,
+
+    "type": "panel",
+    "controls": [
+      {
+        "inner@e_common.capacity_tank_inner": {
+          "size": ["100% - 4px", "100% - 6px"],
+          "offset": [0, -1]
+        }
+      },
+      {
+        "bg": {
+          "type": "image",
+          "texture": "$tank_background_texture",
+          "size": ["100%","100%"],
+          "layer": 59
+        }
+      },
+      {
+        "shadow": {
+          "type": "image",
+          "texture": "textures/electron_ui/misc/shadow",
+          "keep_ratio": false,
+          "alpha": 0.4,
+          "anchor_from": "bottom_middle",
+          "size": ["135%", "10%"],
+          "visible": "$use_shadow",
+          "layer": 50
+        }
+      },
+      {
+        "border_and_hover_text@e_common.border_and_hover_text": {
+          "visible": "$use_focus_border_and_hover_text"
+        }
+      }
+    ]
+  },
+
+  "border_and_hover_text": {
+    "$hover_text_bindings|default": [
+      {
+        "binding_type": "collection",
+        "binding_collection_name": "form_buttons",
+        "binding_name": "#form_button_text"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "#form_button_text",
+        "target_property_name": "#hover_text"
+      }
+    ],
+
+    "type": "button",
+    "hover_control": "hover",
+    "focus_enabled": true,
+    "sound_name": "",
+    "controls": [
+      {
+        "hover": {
+          "type": "image",
+          "layer": 100,
+          "size": ["100% + 2px", "100% + 2px"],
+          "texture": "textures/ui/focus_border_white",
+          "controls": [
+            {
+              "hover@common.hover_text": {
+                "layer": 110,
+                "bindings": "$hover_text_bindings"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "",
+        "mapping_type": "focused"
+      }
+    ]
+  },
+
+  "capacity_tank_inner": {
+    "$fill_texture|default": "textures/electron_ui/filler/be_filler",
+
+    "$use_graduation|default": true,
+
+    "type": "panel",
+    "controls": [
+      {
+        "graduation": {
+          "type": "image",
+          "texture": "textures/electron_ui/background/graduation_patern",
+          "tiled": true,
+          "tiled_scale": [1, 1],
+          "size": ["100% - 16px", "100%"],
+          "layer": 61,
+          "anchor_from": "top_left",
+          "anchor_to": "top_left",
+          "visible": "$use_graduation"
+        }
+      },
+      {
+        "graduation_specific": {
+          "type": "image",
+          "texture": "textures/electron_ui/background/graduation_patern_specific",
+          "tiled": true,
+          "tiled_scale": [1, 1],
+          "size": [16, "100%"],
+          "layer": 61,
+          "anchor_from": "top_right",
+          "anchor_to": "top_right",
+          "visible": "$use_graduation"
+        }
+      },
+      {
+        "fill": {
+          "$clip_bindings|default": [
+            {
+              "binding_type": "collection",
+              "binding_collection_name": "form_buttons",
+              "binding_name": "#form_button_text"
+            },
+            {
+              "binding_type": "view",
+              "source_property_name": "((#form_button_text + $zero) * $milli)",
+              "target_property_name": "#clip_ratio"
+            }
+          ],
+
+          "type": "image",
+          "texture": "$fill_texture",
+          "tiled": true,
+          "tiled_scale": [1, 1],
+          "layer": 60,
+          "anchor_from": "bottom_left",
+          "anchor_to": "bottom_left",
+          "clip_direction": "down",
+          "clip_pixelperfect": false,
+          "size": ["100%", "100%"],
+
+          "$zero": 0,
+          "$milli": 0.001,
+          "bindings": "$clip_bindings"
+        }
+      }
+    ]
+  },
+
+  "machine_title": {
+    "type": "label",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": [0, 4],
+    "shadow": true,
+    "font_scale_factor": 1.1,
+    "font_type": "MinecraftTen",
+    "layer": 15,
+    "size": ["default", "default"],
+    "text": "#title_text",
+    "bindings": [
+      {
+        "binding_name": "#title_text"
+      }
+    ]
+  },
+
+  "machine_form_button": {
+    "$button_texture|default": "$button_texture",
+    "type": "button",
+    "hover_control": "hover",
+    "focus_enabled": true,
+    "sound_name": "random.click",
+    "bindings": [
+      {
+        "binding_type": "collection_details",
+        "binding_collection_name": "form_buttons"
+      }
+    ],
+    "controls": [
+      {
+        "label": {
+          "type": "label",
+          "text": "#form_button_text",
+          "shadow": true,
+          "layer": 70,
+          "size": ["default", "default"],
+          "max_size": ["100% - 6px", "100% - 4px"],
+          "bindings": [
+            {
+              "binding_name": "#form_button_text",
+              "binding_type": "collection",
+              "binding_collection_name": "form_buttons"
+            }
+          ]
+        }
+      },
+      {
+        "button_bg": {
+          "type": "image",
+          "texture": "$button_texture"
+        }
+      },
+      {
+        "hover": {
+          "type": "image",
+          "alpha": 0.5,
+          "texture": "textures/ui/Black",
+          "controls": [
+            {
+              "border": {
+                "type": "image",
+                "size": ["100% + 2px", "100% + 2px"],
+                "texture": "textures/ui/focus_border_white"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "button_mappings": [
+      {
+        "from_button_id": "button.menu_select",
+        "to_button_id": "button.form_button_click",
+        "mapping_type": "pressed"
+      },
+      {
+        "from_button_id": "button.menu_ok",
+        "to_button_id": "button.form_button_click",
+        "mapping_type": "focused"
+      }
+    ]
+  }
+}

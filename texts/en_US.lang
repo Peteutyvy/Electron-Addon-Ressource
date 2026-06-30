@@ -1,0 +1,118 @@
+pack.name=Electron Addon RP
+pack.description=Ressource pack for Electron Addon: an addon about electricity and other stuff
+
+electron:cables=Cables
+electron:be_orbs=BE orbs
+
+electron.cable.warn.different_dimension=The cable may not be interdimensionnal
+electron.cable.warn.too_far=The connector is too far
+electron.cable.warn.already_connected=There's already a cable
+electron.cable.warn.un_binded=The cable isn't binded anymore
+electron.cable.warn.binded=The cable is now binded to this cable connector\n(Shift + Right click to unbind)
+electron.cable.warn.connected=The cable is now connected
+
+electron.machine.coal_generator.ui.title=Coal generator
+electron.machine.coal_generator.ui.body=Ohhh this is hot!\nWhat do you want to do?
+electron.machine.coal_generator.ui.button.remove_fuel=Remove fuelee
+electron.machine.coal_generator.warn.full=The storage is full
+electron.machine.coal_generator.warn.activated=Coal generator activated
+electron.machine.coal_generator.warn.deactivated=Coal generator deactivated
+
+electron.machine.electrical_refinery.ui.title=Electrical refinery
+electron.machine.electrical_refinery.ui.body=This machine lets you refine uranium with electricity
+electron.machine.electrical_refinery.ui.button.remove_uranium=Remove uranium
+electron.machine.electrical_refinery.warn.full=The storage is full
+electron.machine.electrical_refinery.warn.activated=Electrical refinery activated
+electron.machine.electrical_refinery.warn.deactivated=Electrical refinery deactivated
+
+electron.machine.battery.warn.full=The battery is fully charged
+electron.machine.battery.warn.remove_rule=The amount must be at least 100 BE
+electron.machine.battery.warn.not_enough_be=The battery dont have enough energy
+electron.machine.battery.ui.mode_selection=Mode selection
+electron.machine.battery.ui.be_to_item=BE to item transfer
+electron.machine.battery.modes.spread=Spread
+electron.machine.battery.modes.absorb=Absorb
+electron.machine.battery.modes.inactive=Inactive
+
+tile.electron:lithium_battery.name=Lithium battery
+electron.machine.lithium_battery.ui.title=Lithium battery
+electron.machine.lithium_battery.ui.body=This battery can store a little amount of energy\nTransfer rate: 100 BE
+
+tile.electron:lithium_battery_upgraded.name=Upgraded lithium battery
+electron.machine.lithium_battery_upgraded.ui.title=Upgraded lithium battery
+electron.machine.lithium_battery_upgraded.ui.body=This battery can store a little amount of energy\nTransfer rate: 500 BE
+
+tile.electron:lithium_battery_elite.name=Elite lithium battery
+electron.machine.lithium_battery_elite.ui.title=Elite Lithium battery
+electron.machine.lithium_battery_elite.ui.body=This battery can store a little amount of energy\nTransfer rate: 2500 BE
+
+tile.electron:lithium_battery_ultimate.name=Ultimate lithium battery
+electron.machine.lithium_battery_ultimate.ui.title=Ultimate lithium battery
+electron.machine.lithium_battery_ultimate.ui.body=This battery can store a little amount of energy\nTransfer rate: 10000 BE
+
+electron.button.activate=§aActivate
+electron.button.deactivate=§cDeactivate
+electron.button.apply=Apply
+electron.misc.mode=Mode
+electron.misc.ui.warn.invalid_number=§cInvalid number
+
+electron.item.be_meter.warn.no_data=§cNo signal...
+electron.item.be_meter.display.cables_connected_amount=Connected cable(s):
+
+item.electron:steel_helmet=Steel helmet
+item.electron:steel_chestplate=Steel chestplate
+item.electron:steel_leggings=Steel leggings
+item.electron:steel_boots=Steel boots
+item.electron:steel_ingot=Steel ingot
+tile.electron:coal_generator.name=Coal generator
+tile.electron:cable_connector.name=Cable connector
+item.electron:plier=Plier
+item.electron:cable=Cable
+item.electron:copper_wire=Copper wire
+
+item.electron:cable1=T-1 Cable
+item.electron:cable2=T-2 Cable
+item.electron:cable3=T-3 Cable
+
+item.electron:be_orb=BE orb
+item.electron:be_orb_big=Big BE orb
+item.electron:be_orb_compressed=Compressed BE orb
+item.electron:be_orb_charged=Charged BE orb
+item.electron:be_orb_supercharged=Supercharged BE orb
+
+item.electron:be_meter=BE meter
+tile.electron:lithium_battery.name=Lithium battery
+
+tile.electron:raw_spodumene_block.name=Raw spodumene block
+tile.electron:spodumene_ore.name=Spodumene ore
+item.electron:raw_spodumene=Raw spodumene
+item.electron:lithium_ingot=Lithium ingot
+tile.electron:lithium_block.name=Lithium block
+
+item.electron:reinforced_alloy=Reinforced alloy
+item.electron:reinforced_alloy_plate=Reinforced alloy plate
+
+item.electron:electrical_connector=Electrical connector
+item.electron:be_helmet=BE helmet
+
+item.electron:steel_plate=Steel plate
+item.electron:steel_stick=Steel stick
+item.electron:reinforced_alloy_stick=Reinforced alloy stick
+item.electron:steel_dust=Steel dust
+
+tile.electron:deepslate_uranium_ore.name=Deepslate uranium ore
+item.electron:uranium=Uranium
+item.electron:refined_uranium=Refined uranium
+item.electron:uranium_bar=Uranium bar
+item.electron:refined_uranium_bar=Refined uranium bar
+tile.electron:nuclear_reactor.name=Nuclear reactor
+tile.electron:uranium_ore.name=Uranium ore
+tile.electron:uranium_block.name=Uranium block
+tile.electron:refined_uranium_block.name=Refined uranium block
+item.electron:uranium_ingot=Uranium ingot
+item.electron:refined_uranium_ingot=Refined uranium ingot
+item.electron:electric_circuit1=Electric circuit T-1
+item.electron:electric_circuit2=Electric circuit T-2
+item.electron:electric_circuit3=Electric circuit T-3
+item.electron:circuit_plate=Circuit plate
+tile.electron:electrical_refinery.name=Electrical refinery

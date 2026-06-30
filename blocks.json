@@ -1,0 +1,39 @@
+{
+	"format_version": "1.21.0",
+	"electron:electrical_refinery": {
+		"sound": "stone"
+	},
+	"electron:uranium_block": {
+		"sound": "stone"
+	},
+	"electron:raw_spodumene_block": {
+		"sound": "stone"
+	},
+	"electron:deepslate_uranium_ore": {
+		"sound": "stone"
+	},
+	"electron:uranium_ore": {
+		"sound": "stone"
+	},
+	"electron:fission_nuclear_reactor": {
+		"sound": "stone"
+	},
+	"electron:lithium_battery_upgraded": {
+		"sound": "stone"
+	},
+	"electron:lithium_block": {
+		"sound": "stone"
+	},
+	"electron:spodumene_ore": {
+		"sound": "stone"
+	},
+	"electron:lithium_battery": {
+		"sound": "stone"
+	},
+	"electron:cable_connector": {
+		"sound": "stone"
+	},
+	"electron:coal_generator": {
+		"sound": "stone"
+	}
+}

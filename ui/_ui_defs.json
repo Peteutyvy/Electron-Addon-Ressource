@@ -1,0 +1,14 @@
+{
+  "ui_defs": [
+    "ui/electron_ui/electron_common.json",
+
+    "ui/electron_ui/handlers/long_form_handler.json",
+    "ui/electron_ui/handlers/custom_form_handler.json",
+
+    "ui/electron_ui/be_meter.json",
+
+    "ui/electron_ui/machines/coal_generator.json",
+    "ui/electron_ui/machines/battery.json",
+    "ui/electron_ui/machines/electrical_refinery.json"
+  ]
+}

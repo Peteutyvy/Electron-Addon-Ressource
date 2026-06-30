@@ -1,0 +1,198 @@
+{
+  "namespace": "electrical_refinery",
+
+  "main_electrical_refinery_panel": {
+    "type": "panel",
+    "controls": [
+      {
+        "bg": {
+          "type": "image",
+          "layer": 9,
+          "texture": "$background_texture"
+        }
+      },
+      {
+        "close@common.close_button": {}
+      },
+      {
+        "content@electrical_refinery.content": {}
+      }
+    ]
+  },
+
+  "content": {
+    "type": "panel",
+    "controls": [
+      {
+        "title@e_common.machine_title": {}
+      },
+      {
+        "buttons_panel@electrical_refinery.left_panel": {}
+      },
+      {
+        "tank_panel@electrical_refinery.right_tank_panel": {}
+      }
+    ]
+  },
+
+  "left_panel": {
+    "type": "panel",
+    "size": ["45%", "90%"],
+    "offset": [10, 10],
+    "layer": 70,
+    "anchor_from": "left_middle",
+    "anchor_to": "left_middle",
+    "controls": [
+      {
+        "padding": {
+          "type": "collection_panel",
+          "collection_name": "form_buttons",
+          "size": ["80%", "80%"],
+          "controls": [
+            {
+              "state_button@e_common.machine_form_button": {
+                "collection_index": 3,
+
+                "size": ["100%", 30],
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle",
+                "offset": [0, -40]
+              }
+            },
+            {
+              "state_button@e_common.machine_form_button": {
+                "collection_index": 4,
+
+                "size": ["100%", 30],
+                "anchor_from": "bottom_middle",
+                "anchor_to": "bottom_middle"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+
+  "right_tank_panel": {
+    "type": "stack_panel",
+    "orientation": "horizontal",
+    "anchor_from": "right_middle",
+    "anchor_to": "right_middle",
+    "offset": [-10, 10],
+    "size": ["45%", "90%"],
+    "controls": [
+      {
+        "left": {
+          "type": "panel",
+          "size": ["40%", "100%"],
+          "controls": [
+            {
+              "padding": {
+                "type": "collection_panel",
+                "collection_name": "form_buttons",
+                "size": ["80%", "80%"],
+                "controls": [
+                  {
+                    "top": {
+                      "type": "panel",
+                      "size": ["100%", "47%"],
+                      "anchor_from": "top_middle",
+                      "anchor_to": "top_middle",
+                      "collection_index": 6,
+                      "controls": [
+                        {
+                          "uranium_tank@e_common.capacity_tank": {
+                            "$use_shadow": false,
+                            "$use_focus_border_and_hover_text": true,
+                            "$fill_texture": "textures/electron_ui/filler/uranium_filler",
+                            "$tank_background_texture": "$simple_background_texture",
+                            "$clip_bindings": [
+                              {
+                                "binding_type": "collection",
+                                "binding_collection_name": "form_buttons",
+                                "binding_name": "#form_button_texture"
+                              },
+                              {
+                                "binding_type": "view",
+                                "source_property_name": "((#form_button_texture + $zero) * $milli)",
+                                "target_property_name": "#clip_ratio"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "bottom": {
+                      "type": "panel",
+                      "size": ["100%", "47%"],
+                      "anchor_from": "bottom_middle",
+                      "anchor_to": "bottom_middle",
+                      "collection_index": 7,
+                      "controls": [
+                        {
+                          "refined_uranium@e_common.capacity_tank": {
+                            "$use_shadow": false,
+                            "$use_focus_border_and_hover_text": true,
+                            "$fill_texture": "textures/electron_ui/filler/refined_uranium_filler",
+                            "$tank_background_texture": "$simple_background_texture",
+                            "$clip_bindings": [
+                              {
+                                "binding_type": "collection",
+                                "binding_collection_name": "form_buttons",
+                                "binding_name": "#form_button_texture"
+                              },
+                              {
+                                "binding_type": "view",
+                                "source_property_name": "((#form_button_texture + $zero) * $milli)",
+                                "target_property_name": "#clip_ratio"
+                              }
+                            ]
+                          }
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "right": {
+          "type": "collection_panel",
+          "collection_name": "form_buttons",
+          "size": ["60%", "100%"],
+          "controls": [
+            {
+              "be_tank@e_common.capacity_tank": {
+                "size": ["80%", "80%"],
+      
+                "collection_index": 5,
+      
+                "$use_shadow": false,
+                "$use_focus_border_and_hover_text": true,
+                "$tank_background_texture": "$simple_background_texture",
+                "$clip_bindings": [
+                  {
+                    "binding_type": "collection",
+                    "binding_collection_name": "form_buttons",
+                    "binding_name": "#form_button_texture"
+                  },
+                  {
+                    "binding_type": "view",
+                    "source_property_name": "((#form_button_texture + $zero) * $milli)",
+                    "target_property_name": "#clip_ratio"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

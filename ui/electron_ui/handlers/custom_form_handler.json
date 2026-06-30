@@ -1,0 +1,71 @@
+{
+  "namespace": "custom_form_handler",
+
+  "handler": {
+    "type": "panel",
+    "controls": [
+      {
+        "lithium_battery@custom_form_handler.custom_form_handler": {
+          "size": [220, 180],
+          "$child_control": "battery.main_battery_panel",
+          "$binding_condition_text": "§e§l§e§c§t§r§o§n§0§0§2§r",
+
+          "$background_texture": "textures/electron_ui/background/machine_bg1",
+          "$simple_background_texture": "textures/electron_ui/background/simple_machine_bg1"
+        }
+      },
+      {
+        "lithium_battery_upgraded@custom_form_handler.custom_form_handler": {
+          "size": [220, 180],
+          "$child_control": "battery.main_battery_panel",
+          "$binding_condition_text": "§e§l§e§c§t§r§o§n§0§0§3§r",
+
+          "$background_texture": "textures/electron_ui/background/machine_bg2",
+          "$simple_background_texture": "textures/electron_ui/background/simple_machine_bg2"
+        }
+      },
+      {
+        "lithium_battery_elite@custom_form_handler.custom_form_handler": {
+          "size": [220, 180],
+          "$child_control": "battery.main_battery_panel",
+          "$binding_condition_text": "§e§l§e§c§t§r§o§n§0§0§4§r",
+
+          "$background_texture": "textures/electron_ui/background/machine_bg3",
+          "$simple_background_texture": "textures/electron_ui/background/simple_machine_bg3"
+        }
+      },
+      {
+        "lithium_battery_ultimate@custom_form_handler.custom_form_handler": {
+          "size": [220, 180],
+          "$child_control": "battery.main_battery_panel",
+          "$binding_condition_text": "§e§l§e§c§t§r§o§n§0§0§5§r",
+
+          "$background_texture": "textures/electron_ui/background/machine_bg4",
+          "$simple_background_texture": "textures/electron_ui/background/simple_machine_bg3"
+        }
+      }
+    ]
+  },
+
+  "custom_form_handler": {
+    "$child_control|default": "",
+    "$binding_condition_text|default": "",
+
+    "type": "panel",
+    "controls": [
+      {
+        "dialogue@$child_control": {}
+      }
+    ],
+    "bindings": [
+      {
+        "binding_name": "#title_text"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "(('%.36s' * #title_text) = $binding_condition_text)",
+        "target_property_name": "#visible"
+      }
+    ]
+  }
+}
